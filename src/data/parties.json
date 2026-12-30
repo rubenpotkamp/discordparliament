@@ -1,0 +1,47 @@
+[
+  {
+    "id": "civic",
+    "name": "Civic Reform Party",
+    "abbreviation": "CRP",
+    "color": "#C5A059",
+    "leader": "Sample Leader A",
+    "votes": 124,
+    "platform": "Procedural reform, clear standing orders and published Cabinet reporting."
+  },
+  {
+    "id": "assembly",
+    "name": "Open Assembly",
+    "abbreviation": "OA",
+    "color": "#6FA8C9",
+    "leader": "Sample Leader B",
+    "votes": 94,
+    "platform": "Wider citizen petitions, open committee debate and accessible drafting."
+  },
+  {
+    "id": "commons",
+    "name": "Commons Alliance",
+    "abbreviation": "CA",
+    "color": "#7FAE8B",
+    "leader": "Sample Leader C",
+    "votes": 71,
+    "platform": "Community infrastructure, events and support for new citizens."
+  },
+  {
+    "id": "union",
+    "name": "Constitutional Union",
+    "abbreviation": "CU",
+    "color": "#B48CC0",
+    "leader": "Sample Leader D",
+    "votes": 58,
+    "platform": "Strict constitutional review and careful, limited amendment."
+  },
+  {
+    "id": "forum",
+    "name": "Independent Forum",
+    "abbreviation": "IF",
+    "color": "#D08C74",
+    "leader": "Sample Leader E",
+    "votes": 37,
+    "platform": "Free votes for members and case-by-case support for legislation."
+  }
+]

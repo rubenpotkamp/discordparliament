@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Prime Minister",
+    "holder": "Sample Member 1"
+  },
+  {
+    "title": "Deputy Prime Minister",
+    "holder": "Sample Member 2"
+  },
+  {
+    "title": "Minister of Finance",
+    "holder": "Sample Member 3"
+  },
+  {
+    "title": "Minister of Justice",
+    "holder": "Sample Member 4"
+  },
+  {
+    "title": "Minister of Foreign Affairs",
+    "holder": "Sample Member 5"
+  },
+  {
+    "title": "Minister of Infrastructure & Community",
+    "holder": "Sample Member 6"
+  }
+]

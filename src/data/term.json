@@ -1,0 +1,14 @@
+{
+  "isSampleData": true,
+  "code": "T03",
+  "number": 3,
+  "opens": "2026-11-01",
+  "closes": "2027-02-01",
+  "totalSeats": 31,
+  "method": "dhondt",
+  "coalition": [
+    "civic",
+    "commons"
+  ],
+  "coalitionName": "Civic–Commons Coalition"
+}

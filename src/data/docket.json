@@ -1,0 +1,91 @@
+[
+  {
+    "id": "DP-T03-001",
+    "kind": "bill",
+    "status": "Passed",
+    "filed": "2026-11-21",
+    "term": "T03",
+    "body": {
+      "title": "Public Gazette Act",
+      "sponsors": "Sample Member 4",
+      "coSponsors": "Sample Member 2",
+      "billType": "Government Bill",
+      "fiscalImpact": "None",
+      "preamble": "Citizens should be able to find every act and decree in one public record.",
+      "definitions": "\"Gazette\" means the official public record of acts, decrees and certified results.",
+      "clauses": "1. Every act passed by Parliament shall be published in the Gazette.\n2. Publication shall occur within seven days of passage.\n3. The Gazette shall be readable by all Verified Citizens.",
+      "funding": "Maintained by the Civil Service within existing duties.",
+      "effectiveDate": "Upon publication"
+    }
+  },
+  {
+    "id": "DP-T03-002",
+    "kind": "bill",
+    "status": "In Debate",
+    "filed": "2026-12-12",
+    "term": "T03",
+    "body": {
+      "title": "Citizen Petitions Act",
+      "sponsors": "Sample Leader B",
+      "coSponsors": "Sample Member 9",
+      "billType": "Private Member's Bill",
+      "fiscalImpact": "None",
+      "preamble": "The right to petition needs a clear route to the floor.",
+      "definitions": "\"Petition\" means a written request to Parliament signed by Verified Citizens.",
+      "clauses": "1. A petition with ten signatures shall be entered on the docket.\n2. The Speaker shall schedule it for debate within fourteen days.",
+      "funding": "No funding required.",
+      "effectiveDate": "Start of the next term"
+    }
+  },
+  {
+    "id": "A-01",
+    "kind": "amendment",
+    "status": "Tabled",
+    "filed": "2026-12-16",
+    "term": "T03",
+    "body": {
+      "parentBill": "DP-T03-002",
+      "mover": "Sample Leader D",
+      "targetClause": "Clause 1",
+      "action": "REPLACE",
+      "currentText": "A petition with ten signatures shall be entered on the docket.",
+      "proposedText": "A petition with fifteen signatures shall be entered on the docket.",
+      "rationale": "A higher threshold protects floor time."
+    }
+  },
+  {
+    "id": "DP-T03-003",
+    "kind": "bill",
+    "status": "Rejected",
+    "filed": "2026-11-28",
+    "term": "T03",
+    "body": {
+      "title": "Sitting Hours Act",
+      "sponsors": "Sample Leader E",
+      "coSponsors": "",
+      "billType": "Private Member's Bill",
+      "fiscalImpact": "None",
+      "preamble": "Fixed sitting hours would make attendance predictable.",
+      "definitions": "\"Sitting\" means a scheduled session of Parliament presided over by the Speaker.",
+      "clauses": "1. Parliament shall sit at a fixed hour each week.",
+      "funding": "No funding required.",
+      "effectiveDate": "Upon passage"
+    }
+  },
+  {
+    "id": "MNC-T03-001",
+    "kind": "no-confidence",
+    "status": "Rejected",
+    "filed": "2026-12-03",
+    "term": "T03",
+    "body": {
+      "mover": "Sample Leader B",
+      "seconders": "Sample Leader D\nSample Leader E",
+      "target": "Minister of Finance",
+      "basis": "Article V: Motions of No Confidence",
+      "resolution": "That this Parliament has no confidence in the Minister of Finance.",
+      "grounds": "The quarterly treasury report was not laid before Parliament on time.",
+      "remedy": "That the Minister of Finance resign."
+    }
+  }
+]

@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "numeral": "I",
+      "title": "Sovereignty and Proportional Democracy",
+      "provisions": [
+        "Sovereignty rests with the Verified Citizens of The Discord Parliament.",
+        "Parliament is elected by proportional representation every three months."
+      ]
+    },
+    {
+      "numeral": "II",
+      "title": "Rights and Duties of Citizens",
+      "provisions": [
+        "Citizens enjoy free speech, freedom of association and equal standing.",
+        "Citizens may petition and may appeal.",
+        "Citizens carry duties to the institution alongside these rights."
+      ]
+    },
+    {
+      "numeral": "III",
+      "title": "Parliament",
+      "provisions": [
+        "Parliament is the primary lawmaker.",
+        "Parliament holds the power of the purse."
+      ]
+    },
+    {
+      "numeral": "IV",
+      "title": "Cabinet Accountability",
+      "provisions": [
+        "The Cabinet is accountable to Parliament."
+      ]
+    },
+    {
+      "numeral": "V",
+      "title": "Motions of No Confidence",
+      "provisions": [
+        "If a motion against an individual Minister carries, that Minister resigns.",
+        "If a motion against the Cabinet carries, the Cabinet falls, leading to re-formation or an early election."
+      ]
+    },
+    {
+      "numeral": "VI",
+      "title": "Judicial Review",
+      "provisions": [
+        "The Supreme Court is independent and may review acts for constitutionality."
+      ]
+    }
+  ],
+  "rulesOfOrder": [
+    {
+      "title": "Address the Chair",
+      "text": "All remarks are directed to the Speaker."
+    },
+    {
+      "title": "Policy, never the person",
+      "text": "Debate the measure, not the member who proposes it."
+    },
+    {
+      "title": "Recognised turns",
+      "text": "Speak when the Speaker has recognised you."
+    },
+    {
+      "title": "Points of Order",
+      "text": "A member may raise a Point of Order on a breach of procedure."
+    },
+    {
+      "title": "Sanctions",
+      "text": "Disorder is subject to sanction."
+    }
+  ],
+  "enforcement": [
+    {
+      "id": "order",
+      "title": "Disorder in the chamber",
+      "path": [
+        "A member raises a Point of Order, or the Speaker acts directly.",
+        "The Speaker, as neutral presiding officer, rules and may apply a sanction."
+      ]
+    },
+    {
+      "id": "appeals",
+      "title": "Appeals by citizens",
+      "path": [
+        "Citizens have the right to appeal (Article II).",
+        "The body that hears each kind of appeal, and the deadline, are to be set in the ratified Standing Orders."
+      ]
+    },
+    {
+      "id": "judicial-review",
+      "title": "Constitutional questions",
+      "path": [
+        "The matter is referred to the Supreme Court.",
+        "The Court reviews it independently (Article VI)."
+      ]
+    },
+    {
+      "id": "elections",
+      "title": "Elections and parties",
+      "path": [
+        "The Electoral Council certifies parties and audits elections."
+      ]
+    },
+    {
+      "id": "confidence",
+      "title": "Holding Ministers to account",
+      "path": [
+        "A Motion of No Confidence is filed (Article V).",
+        "If carried against a Minister, the Minister resigns; if against the Cabinet, it falls."
+      ]
+    }
+  ]
+}

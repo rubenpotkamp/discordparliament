@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ground: #121a26;
+  --color-deep: #0c121a;
+  --color-gold: #c5a059;
+  --color-ivory: #f4f1ea;
+  --color-muted: #b9bcc2;
+  --color-line: rgb(197 160 89 / 0.28);
+  --font-serif: "EB Garamond Variable", Garamond, Georgia, serif;
+  --font-sans: "Source Sans 3 Variable", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html { color-scheme: dark; }
+  body { @apply bg-ground text-ivory font-sans text-[1.0625rem] leading-relaxed antialiased; }
+  h1, h2, h3 { @apply font-serif font-medium text-balance leading-tight; }
+  h1 { @apply text-4xl sm:text-5xl; }
+  h2 { @apply text-3xl; }
+  h3 { @apply text-xl; }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+  ::selection { background: var(--color-gold); color: var(--color-deep); }
+}
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center border border-gold px-5 py-2 font-semibold tracking-wide text-ivory transition-colors hover:bg-gold hover:text-deep disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-transparent disabled:hover:text-ivory;
+}
+
+/* Declared after .btn so its colours win. */
+.btn-solid {
+  @apply btn bg-gold text-deep hover:bg-ivory hover:border-ivory;
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .eyebrow { @apply font-mono text-xs uppercase tracking-[0.18em] text-gold; }
+  .docket-id { @apply font-mono text-sm text-gold; }
+  .field { @apply mt-1 block w-full min-h-11 border border-line bg-deep px-3 py-2 text-ivory placeholder:text-muted/60 focus:border-gold; }
+  .label { @apply block text-sm font-semibold; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
